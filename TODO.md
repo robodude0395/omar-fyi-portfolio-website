@@ -1,4 +1,5 @@
 # Posts to make:
++ A dj usb fidet you you connect to a pc. It spins like a dj table and just like one, you can stop it to stop the music playing in the laptop or pull/push to make th music speed up or slow down just like a dj turntable.
 + Clap actuated switch for fancy bedroom lighting. Its the two claps system which is meant to be robust enough to only toggle when I clap twice. It should be precisely activated on my clap.
 + An antweight robot building game meant to simulate and work like sumo antweight competitions.
 + A tool that allows me to split tracks into stems containing melody, bass, chorus, etc so I can drag and drop them into a system that plays the cong using nothing but discarted appliances. Essentially having my own go at making a floppotron.

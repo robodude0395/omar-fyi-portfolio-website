@@ -1,4 +1,6 @@
 # Posts to make:
++ (In progress) My own multichannel transmitter and receiver using an nrf24l01 pa+lna module. Ensure to list off all it's features including frequency hopping, assignable channels, etc...
++ A funsies project where I make oscilloscope vector graphics on one of the old tvs I have using a microcontroller
 + A dj usb fidet you you connect to a pc. It spins like a dj table and just like one, you can stop it to stop the music playing in the laptop or pull/push to make th music speed up or slow down just like a dj turntable.
 + Clap actuated switch for fancy bedroom lighting. Its the two claps system which is meant to be robust enough to only toggle when I clap twice. It should be precisely activated on my clap.
 + An antweight robot building game meant to simulate and work like sumo antweight competitions.

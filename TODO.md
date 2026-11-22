@@ -1,4 +1,5 @@
 # Posts to make:
++ A dummy self driving pusher robot with settable difficulty levels. It'll chase robots it sees. When It's tilted, it can detect it's tilt with an IMU and drive back or wiggle to get out of a grab or tilt. It's design to chase using 8 line of sight sensors or lidar. These sensors (lidar or line of sight are mounted low and in from similar to existing sumo bots). This is a good practice summy for when there's no robots around.
 + (In progress) My own multichannel transmitter and receiver using an nrf24l01 pa+lna module. Ensure to list off all it's features including frequency hopping, assignable channels, etc...
 + A funsies project where I make oscilloscope vector graphics on one of the old tvs I have using a microcontroller
 + A dj usb fidet you you connect to a pc. It spins like a dj table and just like one, you can stop it to stop the music playing in the laptop or pull/push to make th music speed up or slow down just like a dj turntable.
